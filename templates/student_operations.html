@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Operations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+
+            <h1>Student Operations</h1>
+            <p class="subtitle">Manage all student records from one place</p>
+
+            <div class="btn-group">
+                <form action="/add_student">
+                    <button class="btn">Add Student</button>
+                </form>
+
+                <form action="/view_students">
+                    <button class="btn">View Student</button>
+                </form>
+
+                <form action="/update_students">
+                    <button class="btn">Update Student</button>
+                </form>
+
+                <form action="/delete_student">
+                    <button class="btn">Delete Student</button>
+                </form>
+            </div>
+
+            <form action="/">
+                <button class="btn">Back to Home</button>
+            </form>
+
+        </div>
+    </div>
+</body>
+</html>

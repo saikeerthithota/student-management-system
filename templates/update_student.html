@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Edit Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='update_student.css') }}">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/view_students">View Students</a>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h1>Update Student</h1>
+            <form method="POST" onsubmit="return validate(event)">
+                <label>Roll Number</label>
+                <input type="text" name="urollno" id="urollno" placeholder="Enter Rollno that need to be Updated"
+                    required>
+                <label>Student Name</label>
+                <input type="text" name="us_name" id="us_name" placeholder="Enter Student name that need to be updated"
+                    required>
+                <label>Class</label>
+                <input type="number" name="uclass" id="uclass" placeholder="Enter Class No that need to be updated"
+                    required>
+                <button class="btn">Update Student</button>
+            </form>
+            <form action="/student_operations">
+                <button class="btn btn-secondary">Back</button>
+            </form>
+            <div id="output">
+
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    function validate(event) {
+        var urollno = document.getElementById('urollno').value.trim();
+        var us_name = document.getElementById('us_name').value.trim();
+        var uclass = document.getElementById('uclass').value.trim();
+        var urollno_check = /^\d{1,5}$/;
+        if (!urollno.match(urollno_check)) {
+            document.getElementById("output").innerHTML = "Please enter a exisiting roll number and Roll number must contain only numbers (1–5 digits).";
+            return false;
+        }
+        var us_name_check = /^[A-Za-z ]{2,}$/;
+        if (!us_name.match(us_name_check)) {
+            document.getElementById("output").innerHTML = 'Student name must contain only letters.';
+            return false;
+        }
+        var uclass_check = /^(1[0-2]|[1-9])$/;
+        if (!uclass.match(uclass_check)) {
+            document.getElementById("output").innerHTML = "Class must be between 1 and 12.";
+            return false;
+        }
+        document.getElementById("output").innerHTML = "";
+        return true;
+    }
+</script>
+
+</html>

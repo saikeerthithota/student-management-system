@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(to bottom right, #eef3f8, #dfe9f3);
+    min-height:100vh;
+    color:#333;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1000px;
+    margin:50px auto;
+    padding:10px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:28px 30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* HEADINGS */
+.card h1{
+    font-size:30px;
+    color:#1e3c72;
+    margin-bottom:8px;
+}
+
+.subtitle{
+    color:#555;
+    margin-bottom:10px;
+}
+
+.quote{
+    font-style:italic;
+    color:#1e3c72;
+    margin-bottom:18px;
+}
+
+/* BUTTONS */
+.btn-group{
+    margin:20px 0;
+}
+
+.card form{
+    display:inline-block;
+    margin:8px;
+}
+
+.btn{
+    padding:12px 26px;
+    border:none;
+    border-radius:25px;
+    background:#2a5298;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1e3c72;
+    transform:translateY(-2px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* HIGHLIGHT BOX */
+.highlight-box{
+    margin-top:20px;
+    background:#f4f7fb;
+    padding:15px;
+    border-radius:10px;
+}
+
+.highlight-box h3{
+    margin-bottom:10px;
+    color:#1e3c72;
+}
+
+.highlight-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    font-weight:600;
+}
+
+/* INFO SECTIONS */
+.info-section{
+    margin-top:22px;
+    text-align:left;
+}
+
+.info-section h3{
+    color:#1e3c72;
+    margin-bottom:8px;
+}
+
+.info-section ul{
+    padding-left:20px;
+    line-height:24px;
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    margin:30px 0;
+    font-size:14px;
+    color:#333;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .highlight-grid{
+        grid-template-columns:1fr;
+    }
+}
+/* make form behave like block */
+.card-form{
+    margin:0;
+}
+
+/* REMOVE default button style */
+.card-form button{
+    all: unset;
+    display: block;
+    width: 100%;
+}
+
+/* OPERATION CARD STYLE */
+.op-card{
+    background:#2a5298;
+    color:white;
+    border-radius:14px;
+    padding:25px 15px;
+    cursor:pointer;
+    text-align:center;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.op-card span{
+    font-size:28px;
+}
+
+.op-card h3{
+    margin:10px 0 6px 0;
+    font-size:18px;
+}
+
+.op-card p{
+    font-size:13px;
+    opacity:0.9;
+}
+
+.op-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+    background:#1e3c72;
+}

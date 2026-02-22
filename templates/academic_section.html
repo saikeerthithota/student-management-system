@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Section</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+
+            <div class="header">
+                <h1>Academic Section</h1>
+                <p>Manage marks, results and academic insights</p>
+            </div>
+
+            <div class="ops-grid">
+
+                <form action="/add_student_marks">
+                    <button class="op-card">
+                        <h3>Add Student Marks</h3>
+                        <p>Enter subject-wise marks for students</p>
+                    </button>
+                </form>
+
+                <form action="/results_home">
+                    <button class="op-card">
+                        <h3>Student Results</h3>
+                        <p>View results, grades and toppers</p>
+                    </button>
+                </form>
+
+            </div>
+
+            <form action="/">
+                <button class="op-card">Back to Home</button>
+            </form>
+
+        </div>
+    </div>
+</body>
+
+</html>

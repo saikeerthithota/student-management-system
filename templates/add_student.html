@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='add_student.css') }}">
+</head>
+<body>
+<div class="form-box">
+    <h2>Add Student</h2>
+    <form method="post" action="/add_student" onsubmit="return validate(event)">
+        <input type="text" id="rollno" name="rollno" placeholder="Roll Number">
+        <input type="text" id="sname" name="sname" placeholder="Student Name">
+        <input type="text" id="class1" name="class1" placeholder="Class (1 - 12)">
+        <div id="output"></div>
+        <button type="submit">Add Student</button>
+    </form>
+     <a href="/student_operations" class="back-btn">Back</a>
+</div>
+<script>
+function validate(event) {
+    var rollno = document.getElementById("rollno").value.trim();
+    var sname  = document.getElementById("sname").value.trim();
+    var class1 = document.getElementById("class1").value.trim();
+    // Roll number: 1–5 digits
+    var rollcheck = /^\d{1,5}$/;
+    if (!rollno.match(rollcheck)) {
+         document.getElementById("output").innerHTML = "Please enter a exisiting roll number and Roll number must contain only numbers (1–5 digits).";
+        return false;
+    }
+    // Student name: letters and spaces only
+    var snamecheck = /^[A-Za-z ]{2,}$/;
+    if (!sname.match(snamecheck)) {
+        document.getElementById("output").innerHTML='Student name must contain only letters.';
+        return false;
+    }
+    // Class: 1 to 12
+    var classcheck = /^(1[0-2]|[1-9])$/;
+    if (!class1.match(classcheck)) {
+        document.getElementById("output").innerHTML="Class must be between 1 and 12.";
+        return false;
+    }
+    document.getElementById("output").innerHTML = "";
+    return true;
+}
+</script>
+</body>
+</html>

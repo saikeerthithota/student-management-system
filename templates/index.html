@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+
+            <h1>Student Management System</h1>
+
+            <p class="subtitle">
+                A Smart Portal to Manage Student Records & Academic Performance
+            </p>
+
+            <p class="quote">
+                “Transforming traditional student record keeping into a smart digital academic management system.”
+            </p>
+
+            <!-- MAIN ACTIONS -->
+            <div class="btn-group">
+                <form action="/student_operations">
+                    <button class="btn btn-secondary">Student Operations</button>
+                </form>
+
+                <form action="/academic_section">
+                    <button class="btn btn-secondary">Academic Section</button>
+                </form>
+            </div>
+
+            <!-- WHY THIS SYSTEM -->
+            <div class="info-section">
+                <h3>Why This Portal?</h3>
+                <ul>
+                    <li>Maintain student records using Roll Numbers</li>
+                    <li>Track subject-wise academic performance</li>
+                    <li>Automatic result, percentage and grade calculation</li>
+                    <li>Identify class toppers and school toppers easily</li>
+                    <li>Simple and user-friendly dashboard for schools</li>
+                </ul>
+            </div>
+
+            <!-- HOW IT WORKS -->
+            <div class="info-section">
+                <h3>How It Works?</h3>
+                <p>Add Student → Enter Marks → Generate Results → Analyze Performance</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>
+            © 2026 Student Management System |
+            Designed & Developed by Sai Karthikeya Birru |
+            Backend: Flask | Database: MySQL | Frontend: HTML, CSS
+        </p>
+    </footer>
+</body>
+</html>

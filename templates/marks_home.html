@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Marks</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='marks1.css') }}">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/school_toppers"><button>🏆 View School Toppers</button></a>
+        <a href="/class_toppers"><button>🥇 View Class Toppers</button></a>
+    </div>
+    <div class="card">
+        <h2>Student Marks Section</h2>
+        <form action="/view_marks_page" method="post">
+            <input type="text" name="rollno" placeholder="Enter Roll No" required>
+            <button type="submit">View Result</button>
+        </form>
+        <a href="{{ url_for('view_all_results') }}">
+            <button class="btn btn-secondary">View All Results</button>
+        </a>
+        <a href="{{ url_for('academic_section') }}">
+            <button class="btn btn-secondary">Back</button>
+        </a>
+    </div>
+</body>
+</html>

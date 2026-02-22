@@ -1,0 +1,118 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #eef4fb, #e3edf9);
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffd700;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+}
+
+/* Card */
+.card {
+    background: white;
+    width: 420px;
+    padding: 35px 40px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Title */
+.card h1 {
+    margin-bottom: 25px;
+    color: #1e3c72;
+    font-size: 26px;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    margin-top: 15px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2a5298;
+    outline: none;
+    box-shadow: 0 0 6px rgba(42, 82, 152, 0.3);
+}
+
+/* Button */
+.btn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: linear-gradient(to right, #2a5298, #1e3c72);
+    transform: scale(1.03);
+}
+
+/* Danger Button (Delete) */
+.btn-danger {
+    background: linear-gradient(to right, #b31217, #e52d27);
+}
+
+.btn-danger:hover {
+    background: linear-gradient(to right, #e52d27, #b31217);
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(229, 45, 39, 0.4);
+}

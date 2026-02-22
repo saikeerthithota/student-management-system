@@ -1,0 +1,89 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY BACKGROUND (same gradient as image) */
+body {
+    height: 100vh;
+    background: linear-gradient(to bottom right, #eef3f8, #dfe9f3);
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVBAR (same dark blue bar) */
+.navbar {
+    width: 100%;
+    background-color: #123c73;
+    padding: 15px 30px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.navbar a {
+    text-decoration: none;
+}
+
+.navbar a,
+.navbar button {
+    color: white;
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* CENTER CARD */
+.card {
+    width: 380px;
+    margin: auto;
+    background: white;
+    padding: 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* INPUT FIELD */
+.card input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* PRIMARY BUTTON */
+.card button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: #123c73;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.card button:hover {
+    background: #0f2f5c;
+}
+
+/* SECONDARY BUTTON */
+.btn-secondary {
+    background: #e0e0e0;
+    color: #333;
+    border-radius: 25px;
+}
+
+.btn-secondary:hover {
+    background: #cfcfcf;
+}

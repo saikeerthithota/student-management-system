@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>View Students</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='view.css') }}">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/add_student">Add Student</a>
+        <a href="/update_students">Update Student</a>
+        <a href="/delete_student">Delete Student</a>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h1 class="page-title">Student List</h1>
+
+            {% if students %}
+            <table class="student-table">
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Student Name</th>
+                        <th>Class</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for s in students %}
+                    <tr>
+                        <td>{{ s.rollno }}</td>
+                        <td>{{ s.sname }}</td>
+                        <td>{{ s.class }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+
+            </table>
+            {% else %}
+            <p class="empty-msg">No students added yet.</p>
+            {% endif %}
+        </div>
+        <form action="/student_operations">
+            <button class="btn btn-secondary">Back</button>
+        </form>
+    </div>
+</body>
+
+</html>

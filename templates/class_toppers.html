@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class Toppers</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style2.css') }}">
+</head>
+<body>
+<div class="card">
+    <h1>🥇 Class Top 3 Toppers</h1>
+
+    {% for cls, students in class_top.items() %}
+        <h2>Class {{ cls }}</h2>
+        <table class="result-table">
+            <tr>
+                <th>Rank</th>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>%</th>
+            </tr>
+
+            {% for s in students %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ s[1] }}</td>
+                <td>{{ s[2] }}</td>
+                <td>{{ s[3] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <br>
+    {% endfor %}
+
+    <a href="/results_home" class="back-btn">Back</a>
+</div>
+</body>
+</html>

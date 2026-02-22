@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Marks</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='marks.css') }}">
+</head>
+<body>
+<div class="card">
+    <h2>Add Subject Marks</h2>
+
+    <form action="/save_marks" method="post">
+        <input type="hidden" name="rollno" value="{{ rollno }}">
+
+        <input type="number" name="s1" placeholder="Subject 1" required>
+        <input type="number" name="s2" placeholder="Subject 2" required>
+        <input type="number" name="s3" placeholder="Subject 3" required>
+        <input type="number" name="s4" placeholder="Subject 4" required>
+        <input type="number" name="s5" placeholder="Subject 5" required>
+
+        <button type="submit">Save Marks</button>
+    </form>
+</div>
+</body>
+</html>
